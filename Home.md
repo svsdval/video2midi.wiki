@@ -1,0 +1,12 @@
+# Welcome to the video2midi wiki!
+
+video2midi is an open source crossplatfrom utility, written in python for creating midi file from Synthesia video and the like.. 
+![main window](docs/mainwindow.png?raw=true "main window")
+
+## Features
+- Single-channell midi export
+- Multi-channell support midi export
+- Possibility of change tempo in output midi file
+- Possibility of change note base octave in output midi file
+
+## Instalation
