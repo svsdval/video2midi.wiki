@@ -10,3 +10,4 @@ video2midi is an open source crossplatfrom utility, written in python for creati
 - Possibility of change note base octave in output midi file
 
 ## Instalation
+- [Using video2midi from github on Windows](https://github.com/svsdval/video2midi/wiki/Using-video2midi-from-github-on-Windows)
