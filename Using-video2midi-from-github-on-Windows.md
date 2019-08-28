@@ -39,7 +39,7 @@
 
 I also ask you to make sure that the drivers for the video card are installed, since OpenGL is required for operation. If you not have  hardware accelerated OpenGL  you need to install some software OpenGL render or OpenGL to DirectX wrapper.
 
-For example, when you run v2m you hame this error:
+For example, when you run v2m you have this error:
 ```python
 Traceback (most recent call last):
   File "C:\ProgramData\Anaconda3_32\lib\site-packages\OpenGL\latebind.py", line 41, in __call__
