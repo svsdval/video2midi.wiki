@@ -127,3 +127,4 @@ To use Mesa 3D you need:
 2. Download Mesa3D Windows 32 bit build from here: https://fdossena.com/?p=mesa/index.frag
 3. Extract archive to your preferred path of Anaconda 32 bit, for example like this: C:\ProgramData\Anaconda3\opengl32.dll
 
+Replace the system's OpenGL library opengl32.dll in directory  C:/Windows/System32 it bad idea... it will work until you need original hardware accelerated OpenGL ( for example when you change your videocard or sucsessfull installed drivers for your videocard ) ... so be careful ...
