@@ -34,7 +34,96 @@
 12. After a successful installation, you will see something like this:
 ![Downloading Anaconda](https://github.com/svsdval/video2midi/blob/master/docs/win_install/install_13.jpg?raw=true)
 
-13. Then you need to change the working directory to the directory using the v2m.py script and run v2m with your favorite video file, for example, I use Axel.webm located in the same directoryю
+13. Then you need to change the working directory to the directory where locate the v2m.py script and run v2m with your favorite video file, for example, I use Axel.webm located in the same directory:
 ![Downloading Anaconda](https://github.com/svsdval/video2midi/blob/master/docs/win_install/install_14.jpg?raw=true)
 
 I also ask you to make sure that the drivers for the video card are installed, since OpenGL is required for operation. If you not have  hardware accelerated OpenGL  you need to install some software OpenGL render or OpenGL to DirectX wrapper.
+
+For example, when you run v2m you hame this error:
+```python
+Traceback (most recent call last):
+  File "C:\ProgramData\Anaconda3_32\lib\site-packages\OpenGL\latebind.py", line 41, in __call__
+    return self._finalCall( *args, **named )
+TypeError: 'NoneType' object is not callable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ".\v2m.py", line 1772, in <module>
+    main();
+  File ".\v2m.py", line 1530, in main
+    loadImage();
+  File ".\v2m.py", line 437, in loadImage
+    glTexImage2D(GL_TEXTURE_2D, 0, 3, video_width, video_height, 0, GL_RGB, GL_UNSIGNED_BYTE, cv2.cvtColor(image,COLOR_BGR2RGB) );
+  File "C:\ProgramData\Anaconda3_32\lib\site-packages\OpenGL\latebind.py", line 45, in __call__
+    return self._finalCall( *args, **named )
+  File "C:\ProgramData\Anaconda3_32\lib\site-packages\OpenGL\wrapper.py", line 875, in wrapperCall
+    raise err
+  File "C:\ProgramData\Anaconda3_32\lib\site-packages\OpenGL\wrapper.py", line 868, in wrapperCall
+    result = wrappedOperation( *cArguments )
+  File "C:\ProgramData\Anaconda3_32\lib\site-packages\OpenGL\error.py", line 232, in glCheckError
+    baseOperation = baseOperation,
+OpenGL.error.GLError: GLError(
+        err = 1281,
+        description = b'\xed\xe5\xe4\xee\xef\xf3\xf1\xf2\xe8\xec\xee\xe5 \xe7\xed\xe0\xf7\xe5\xed\xe8\xe5',
+        baseOperation = glTexImage2D,
+        pyArgs = (
+                GL_TEXTURE_2D,
+                0,
+                3,
+                1920,
+                1080,
+                0,
+                GL_RGB,
+                GL_UNSIGNED_BYTE,
+                array([[[0, 0, 0],
+        [0, 0, 0],
+        [0, 0, 0],
+        ...,
+        [0, 0, 0],
+        [0, 0, 0],
+        [...,
+        ),
+        cArgs = (
+                GL_TEXTURE_2D,
+                0,
+                3,
+                1920,
+                1080,
+                0,
+                GL_RGB,
+                GL_UNSIGNED_BYTE,
+                array([[[0, 0, 0],
+        [0, 0, 0],
+        [0, 0, 0],
+        ...,
+        [0, 0, 0],
+        [0, 0, 0],
+        [...,
+        ),
+        cArguments = (
+                GL_TEXTURE_2D,
+                0,
+                3,
+                1920,
+                1080,
+                0,
+                GL_RGB,
+                GL_UNSIGNED_BYTE,
+                array([[[0, 0, 0],
+        [0, 0, 0],
+        [0, 0, 0],
+        ...,
+        [0, 0, 0],
+        [0, 0, 0],
+        [...,
+        )
+)
+```
+
+For solve this problem you can use windows build of MESA 3D is an open source software implementation of OpenGL, Vulkan and etc.
+To use Mesa 3D you need:
+1. Install the Anaconda 32 bit version
+2. Download Mesa3D Windows 32 bit build from here: https://fdossena.com/?p=mesa/index.frag
+3. Extract archive to your preferred path of Anaconda 32 bit, for example like this: C:\ProgramData\Anaconda3\opengl32.dll
+
