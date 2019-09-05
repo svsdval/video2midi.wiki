@@ -13,7 +13,7 @@ Second way:
 ```bash
 sudo apt install python-opencv python-pygame python-midiutil python-opengl
 ```
-- then enter then your sudo password.
+- then enter your sudo password.
 
 Then you need to change the working directory to the directory where locate the v2m.py script and run v2m with your favorite video file, for example: 
 ```bash
