@@ -3,9 +3,19 @@ For use video2midi on GNU/Linux you need installed Python depencies for video2mi
 First way:
 - Open your package manager
 - Find and install python and python-pip (if not installed)
-- Then open the "terminal emulator" and type: pip install opencv-python midiutil pygame pyopengl
+- Then open the "terminal emulator" and type: 
+```bash
+pip install opencv-python midiutil pygame pyopengl
+```
 
 Second way:
-- For debian based GNU/Linux distribution open the "terminal emulator" and type sudo apt install python-opencv python-pygame python-midiutil python-opengl, enter then your sudo password.
+- For debian based GNU/Linux distribution open the "terminal emulator" and type:
+```bash
+sudo apt install python-opencv python-pygame python-midiutil python-opengl
+```
+- then enter then your sudo password.
 
-Then you need to change the working directory to the directory where locate the v2m.py script and run v2m with your favorite video file, for example: python ./v2m.py "my favorite video file.webm"
+Then you need to change the working directory to the directory where locate the v2m.py script and run v2m with your favorite video file, for example: 
+```bash
+python ./v2m.py "my favorite video file.webm"
+```
