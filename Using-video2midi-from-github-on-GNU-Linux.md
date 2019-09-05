@@ -7,3 +7,5 @@ First way:
 
 Second way:
 - For debian based GNU/Linux distribution open the "terminal emulator" and type sudo apt install python-opencv python-pygame python-midiutil python-opengl, enter then your sudo password.
+
+Then you need to change the working directory to the directory where locate the v2m.py script and run v2m with your favorite video file, for example: python ./v2m.py "my favorite video file.webm"
