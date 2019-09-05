@@ -15,7 +15,8 @@ sudo apt install python-opencv python-pygame python-midiutil python-opengl
 ```
 - then enter your sudo password.
 
-Then you need to change the working directory to the directory where locate the v2m.py script and run v2m with your favorite video file, for example: 
+Then after sucsessfuly installing python and depencies, you need to change the working directory to the directory where locate the v2m.py script and run v2m with your favorite video file, and type: python ./v2m.py "favorite video file"
+
 ```bash
 python ./v2m.py "my favorite video file.webm"
 ```
