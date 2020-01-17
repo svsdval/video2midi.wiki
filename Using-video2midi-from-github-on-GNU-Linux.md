@@ -45,7 +45,7 @@ Step 5, Then you need to change the working directory to the directory where loc
 cd v2m/video2midi-master/
 ```
 ![Change dir](https://github.com/svsdval/video2midi/blob/master/docs/gnu_linux_install/var1/6.png?raw=true)
-Step 6, run v2m with your favorite video file, for example, I use The Lord of the Rings - Concerning Hobbits [Synthesia Tutorial]-aHZzk-Ir5jo.mkv located in the same directory:
+Step 6, run v2m with your favorite video file, for example, I use The Lord of the Rings - Concerning Hobbits [Synthesia Tutorial]-aHZzk-Ir5jo located in the same directory:
 ![9](https://github.com/svsdval/video2midi/blob/master/docs/gnu_linux_install/var1/9.png?raw=true)
 Step 7, Enjoy:
 ![10](https://github.com/svsdval/video2midi/blob/master/docs/gnu_linux_install/var1/10.png?raw=true)
@@ -77,14 +77,13 @@ unzip master.zip -d v2m
 ```
 ![6](https://github.com/svsdval/video2midi/blob/master/docs/gnu_linux_install/var2/6.png?raw=true)
 
-Step 5, Then you need to change the working directory to the directory where locate the v2m.py script
-[Synthesia Tutorial]-aHZzk-Ir5jo.mkv located in the same directory:
+Step 5, Then you need to change the working directory to the directory where locate the v2m.py script:
 ```bash
 cd v2m/video2midi-master/
 ```
 ![7](https://github.com/svsdval/video2midi/blob/master/docs/gnu_linux_install/var2/7.png?raw=true)
 
-Step 6, run v2m with your favorite video file, for example, I use The Lord of the Rings - Concerning Hobbits 
+Step 6, run v2m with your favorite video file, for example, I use The Lord of the Rings - Concerning Hobbits [Synthesia Tutorial]-aHZzk-Ir5jo located in the same directory:
 ![8](https://github.com/svsdval/video2midi/blob/master/docs/gnu_linux_install/var2/8.png?raw=true)
 
 Step 7, Enjoy ;)
