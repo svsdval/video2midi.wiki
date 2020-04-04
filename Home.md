@@ -11,3 +11,5 @@ video2midi is an open source crossplatfrom utility, written in python for creati
 
 ## Instalation
 - [Using video2midi from github on Windows](https://github.com/svsdval/video2midi/wiki/Using-video2midi-from-github-on-Windows)
+- [Using video2midi from github on GNU Linux](https://github.com/svsdval/video2midi/wiki/Using-video2midi-from-github-on-GNU-Linux)
+- [Using video2midi from github on Mac OS](https://github.com/svsdval/video2midi/wiki/Using-video2midi-from-github-on-Mac-OS)
