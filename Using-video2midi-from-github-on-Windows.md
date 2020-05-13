@@ -1,3 +1,6 @@
+For install you may go with two different ways: [Watch a video with installing process](https://www.youtube.com/watch?v=RvCj-h58QYc), or use step by step manual with pictures:
+
+Step by step manual:
 1. For use video2midi on M$ Windows you need to install Anaconda 2 or Anaconda 3. For this you need to go to official Anaconda web site and click download:
 ![Downloading Anaconda](https://github.com/svsdval/video2midi/blob/master/docs/win_install/install_01.jpg?raw=true)
 
