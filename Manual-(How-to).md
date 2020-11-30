@@ -15,6 +15,14 @@ Result in midi:
 ![sparks_on_result](https://github.com/svsdval/video2midi/blob/master/docs/manual/use_sparks_on_result.png?raw=true "use_sparks_on_result.png")
 
 ***
+## Snap to grid functionality
+First to good result need to set a start frame [S] key, to calculate  notes time origin, then turn on "Snap to grid". Default notes snap to grid 1/32. Example below:
+![snap to grid](https://github.com/svsdval/video2midi/blob/master/docs/manual/use_snap_to_grid.gif?raw=true "use_snap_to_grid.gif")
+result:
+![snap_to_grid_on1.png](https://github.com/svsdval/video2midi/blob/master/docs/manual/snap_to_grid_on1.png?raw=true "snap_to_grid_on1.png")
+
+
+***
 ## Alternate colors functionality
 Alternate colors functionality used for determinate notes from real video with piano keyboard, where all keys initialized with own colors and when difference between two colors ( initialized and current  ) greather, than the specified value, then keys considered as pressed.
 
