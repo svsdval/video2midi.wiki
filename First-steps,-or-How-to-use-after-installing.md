@@ -15,8 +15,8 @@ Follow few steps to make your first midi:
 For this you need use mouse and keyboard....
 
 * 1.1. Press right mouse button, and set position of the first white key.
-* 1.2. Scroll mouse to increase or decrease horizontal spaces between the keys.
-* 1.3. Press on keyboard Up and Down keys to increase or decrease vertical spaces between the keys.
+* 1.2. Scroll mouse or press on keyboard Left and Right arrows to increase or decrease horizontal spaces between the keys.
+* 1.3. Press on keyboard Up and Down arrows keys to increase or decrease vertical spaces between the keys.
 
 After this manipulations you will see something like this:
 
