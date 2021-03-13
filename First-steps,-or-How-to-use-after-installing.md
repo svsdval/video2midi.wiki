@@ -34,6 +34,7 @@ The some keys on the virtual keyboard will change self colors and shape and show
 * 2.4. Press left mouse button on selected color.
 * 2.5. Then move mouse to color on video which you want to pick the color.
 * 2.6. Then on your keyboard press CTRL key and left mouse button that will update selected color on "color map" window
+* 2.7. Then change key sensitivity on "Settings window" this will change permissible variation for determine as pressed key which depends on difference between colors on "color map" and colors which reads from the video.
 
 ## Step 3. Set up the main settings on "Settings" window.
 ![settings](https://github.com/svsdval/video2midi/wiki/imgs/window/settings.png)
