@@ -45,5 +45,4 @@ The some keys on the virtual keyboard will change self colors and shape and show
 * 4.1. Press on keyboard F2 key to save the your setting on you drive. Settings will be saved as specified video file name + .ini. When you run the video2midi with specified video file name, video2midi will load saved setting, or you can press F3 key to load settings.
 * 4.2. Press ok keyboard Q key, to run reconstruction process, space to break the reconstruction ans save reconstructed notes to midi.
 * 4.3. After reconstitution process done, you will get output file named as specified video file name + 'output.midi'
-
-
+* 4.4. Not all DAW split by channels midi type 0/1/2 while import. So if your DAW import multichannel midi as single channel track, try play with output midi format. Default midi output type is 0.
