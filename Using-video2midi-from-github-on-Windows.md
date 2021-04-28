@@ -1,5 +1,8 @@
-For install you may go with two different ways: [Watch a video with installing process](https://www.youtube.com/watch?v=RvCj-h58QYc), 
+For install you may go with two different ways: [Watch a video with installing process on YouTube](https://www.youtube.com/watch?v=RvCj-h58QYc), 
 Sorry but video no avialible now, because YouTube was remove installation guide with reply: ""We reviewed your content carefully, and have confirmed that it violates our harmful and dangerous policy. We know this is probably disappointing news, but it's our job to make sure that YouTube is a safe place for all.""
+
+[Watch a video with installing process on Rutube](https://rutube.ru/video/1f0ee8350537bf4c89244540334612f4/) / 
+[Watch/Download from google drive](https://drive.google.com/file/d/1A_L-i8dqOnoeJHTMgGPEksdCUPk3JEQB/view?usp=sharing)
 
 or use step by step manual with pictures:
 
