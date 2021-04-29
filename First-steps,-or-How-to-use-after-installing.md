@@ -17,6 +17,7 @@ For this you need use mouse and keyboard....
 * 1.1. Press right mouse button, and set position of the first white key.
 * 1.2. Scroll mouse wheel or press on keyboard Left and Right arrows to increase or decrease horizontal spaces between the keys.
 * 1.3. Press on keyboard Up and Down arrows keys to increase or decrease vertical spaces between the keys.
+* 1.4. For scroll the Video by 100 frames press PageUp and PageDown, for scroll by 1 frame press Shift key + PageUp/PageDown
 
 After this manipulations you will see something like this:
 
