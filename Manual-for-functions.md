@@ -36,3 +36,5 @@ Used for reading Synthesia notes roll to reduce false triggering of black keys. 
 
 reconstruction from: https://www.youtube.com/watch?v=DGjKDQc8LMM
 ![use_rollcheck](https://github.com/svsdval/video2midi/blob/master/docs/manual/use_rollcheck.gif?raw=true "use_rollcheck.gif")
+
+[Watch a video with example](https://www.youtube.com/watch?v=5M-Q62Rhk54)
