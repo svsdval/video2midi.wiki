@@ -29,7 +29,8 @@ Alternate colors functionality used for determinate notes from real video with p
 [Watch a video with example](https://www.youtube.com/watch?v=CF7k9A8Ql7E)
 
 
-Rollcheck functionality:
+***
+## Rollcheck functionality:
 Used for reading Synthesia notes roll to reduce false triggering of black keys. See example here: /midis/rollcheck_example_output/
 
 
