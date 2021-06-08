@@ -27,3 +27,11 @@ result:
 Alternate colors functionality used for determinate notes from real video with piano keyboard, where all keys initialized with own colors and when difference between two colors ( initialized and current  ) greather, than the specified value, then keys considered as pressed.
 
 [Watch a video with example](https://www.youtube.com/watch?v=CF7k9A8Ql7E)
+
+
+Rollcheck functionality:
+Used for reading Synthesia notes roll to reduce false triggering of black keys. See example here: /midis/rollcheck_example_output/
+
+
+reconstruction from: https://www.youtube.com/watch?v=DGjKDQc8LMM
+![use_rollcheck](https://github.com/svsdval/video2midi/blob/master/docs/manual/use_rollcheck.gif?raw=true "use_rollcheck.gif")
